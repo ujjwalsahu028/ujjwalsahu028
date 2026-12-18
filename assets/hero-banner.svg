@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-labelledby="title desc">
+  <title id="title">Ujjwal Sahu</title>
+  <desc id="desc">Data Science • Machine Learning • Decision Intelligence. Turning complex data into predictive insights and practical business decisions. An abstract distribution of points converges into a forecast fan.</desc>
+  <defs>
+    <linearGradient id="navy" x2="1" y2=".4">
+      <stop stop-color="#111b2b"/><stop offset=".58" stop-color="#081529"/><stop offset="1" stop-color="#0a2043"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#347dff" stop-opacity=".15"/><stop offset=".57" stop-color="#4d9eff"/><stop offset="1" stop-color="#72efff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#147bff" stop-opacity=".46"/><stop offset="1" stop-color="#0050fa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#8ecbff" opacity=".23"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1200" height="392" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="392" fill="url(#navy)"/>
+    <ellipse cx="1008" cy="196" rx="265" ry="260" fill="url(#glow)"/>
+    <path fill="url(#dots)" d="M768 0H1200V392H768Z"/>
+    <g stroke="#659df1" stroke-opacity=".22" fill="none">
+      <path d="M771 97H1200M771 196H1200M771 295H1200M837 32V360M1008 32V360M1145 32V360"/>
+      <circle cx="1008" cy="196" r="99"/><circle cx="1008" cy="196" r="146" stroke-dasharray="3 8"/>
+    </g>
+    <g fill="none" stroke="url(#signal)" stroke-width="1.6">
+      <path opacity="0.32" d="M752 118 C842 -40 914 351 1008 196 S1140 25 1236 -18"/>
+      <path opacity="0.37" d="M752 131 C842 -9 914 339 1008 196 S1140 41 1236 5"/>
+      <path opacity="0.42000000000000004" d="M752 144 C842 22 914 327 1008 196 S1140 57 1236 28"/>
+      <path opacity="0.47000000000000003" d="M752 157 C842 53 914 315 1008 196 S1140 73 1236 51"/>
+      <path opacity="0.52" d="M752 170 C842 84 914 303 1008 196 S1140 89 1236 74"/>
+      <path opacity="0.5700000000000001" d="M752 183 C842 115 914 291 1008 196 S1140 105 1236 97"/>
+      <path opacity="0.6200000000000001" d="M752 196 C842 146 914 279 1008 196 S1140 121 1236 120"/>
+      <path opacity="0.67" d="M752 209 C842 177 914 267 1008 196 S1140 137 1236 143"/>
+      <path opacity="1" d="M752 222 C842 208 914 255 1008 196 S1140 153 1236 166"/>
+      <path opacity="0.67" d="M752 235 C842 239 914 243 1008 196 S1140 169 1236 189"/>
+      <path opacity="0.6200000000000001" d="M752 248 C842 270 914 231 1008 196 S1140 185 1236 212"/>
+      <path opacity="0.5700000000000001" d="M752 261 C842 301 914 219 1008 196 S1140 201 1236 235"/>
+      <path opacity="0.52" d="M752 274 C842 332 914 207 1008 196 S1140 217 1236 258"/>
+      <path opacity="0.47000000000000003" d="M752 287 C842 363 914 195 1008 196 S1140 233 1236 281"/>
+      <path opacity="0.42000000000000004" d="M752 300 C842 394 914 183 1008 196 S1140 249 1236 304"/>
+      <path opacity="0.37" d="M752 313 C842 425 914 171 1008 196 S1140 265 1236 327"/>
+      <path opacity="0.32" d="M752 326 C842 456 914 159 1008 196 S1140 281 1236 350"/>
+    </g>
+    <path d="M770 249L812 224L850 246L896 160L942 213L1008 196L1068 140L1114 159L1160 94" stroke="#72eeff" stroke-width="3" fill="none" stroke-linejoin="round"/>
+    <g fill="#081d39" stroke="#96f4ff" stroke-width="3">
+      <circle cx="812" cy="224" r="5"/>
+      <circle cx="850" cy="246" r="5"/>
+      <circle cx="896" cy="160" r="5"/>
+      <circle cx="942" cy="213" r="5"/>
+      <circle cx="1068" cy="140" r="5"/>
+      <circle cx="1114" cy="159" r="5"/>
+      <circle cx="1160" cy="94" r="5"/>
+    </g>
+    <circle cx="1008" cy="196" r="21" fill="#075fe9" stroke="#56b7ff" stroke-width="1.5"/>
+    <circle cx="1008" cy="196" r="9" fill="#ecffff"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="62" y="63" width="56" height="6" rx="3" fill="#428bff"/>
+      <rect x="124" y="63" width="15" height="6" rx="3" fill="#66e7ff"/>
+      <text x="58" y="164" font-size="88" font-weight="700" letter-spacing="-3" fill="#f6faff">Ujjwal Sahu</text>
+      <text x="62" y="219" font-size="24" font-weight="700" fill="#8edcff">Data Science • Machine Learning • Decision Intelligence</text>
+      <text x="62" y="284" font-size="25" fill="#d2deef">Turning complex data into predictive insights</text>
+      <text x="62" y="319" font-size="25" fill="#d2deef">and practical business decisions.</text>
+    </g>
+  </g>
+</svg>
